@@ -1,0 +1,25 @@
+% copy and past the following into any additional sections
+% write up goes in between \begin{document} and \end{document} :-)
+
+\documentclass[../main.tex]{subfiles}
+\graphicspath{{\subfix{../images/}}}
+
+\begin{document}
+% boiler plate for a standard figure
+\blindtext
+\begin{figure}[th] % or use H for exact placing
+    \centering
+    \includegraphics[width=0.55\linewidth]{images/amino-acid.png}
+    \caption{An example figure. This one is of an amino acid.}
+    \label{fig: amino acid}
+\end{figure}
+\blindtext[2]
+\begin{wrapfigure}{r}{0.4\textwidth}
+    \centering
+    \includegraphics[width=0.38\textwidth]{images/amino-acid.png}
+    \caption{This figure should have text wrapped around it. Keep captions small, otherwise they may bleed into the paragraph body.}
+    \label{fig:wrapped}
+\end{wrapfigure}
+\blindtext[2]
+
+\end{document}

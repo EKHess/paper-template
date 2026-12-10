@@ -1,0 +1,106 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{engelExplorationDNASystems}{article}{}
+      \name{author}{1}{}{%
+        {{hash=c7c0cc06f5a6419fe552f3f9b8c0044e}{%
+           family={Engel},
+           familyi={E\bibinitperiod},
+           given={Megan\bibnamedelima Clare},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{c7c0cc06f5a6419fe552f3f9b8c0044e}
+      \strng{fullhash}{c7c0cc06f5a6419fe552f3f9b8c0044e}
+      \strng{bibnamehash}{c7c0cc06f5a6419fe552f3f9b8c0044e}
+      \strng{authorbibnamehash}{c7c0cc06f5a6419fe552f3f9b8c0044e}
+      \strng{authornamehash}{c7c0cc06f5a6419fe552f3f9b8c0044e}
+      \strng{authorfullhash}{c7c0cc06f5a6419fe552f3f9b8c0044e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{title}{Exploration of {{DNA}} Systems under Internal and External Forcing Using Coarse-Grained Modelling}
+      \field{year}{2018}
+      \field{dateera}{ce}
+      \verb{file}
+      \verb /home/erichess/Zotero/storage/NHP2VVZ2/Engel - 2018 - Exploration of DNA systems under internal and external forcing using coarse-grained modelling.pdf
+      \endverb
+    \endentry
+    \entry{levittComputerSimulationProtein1975}{article}{}
+      \name{author}{2}{}{%
+        {{hash=fbcc405a8e05845d902b1dea21f064ad}{%
+           family={Levitt},
+           familyi={L\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=61b54c88bc31516307cc386ff516f31b}{%
+           family={Warshel},
+           familyi={W\bibinitperiod},
+           given={Arieh},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{45f898413e6293ce69b877caa15d1b9b}
+      \strng{fullhash}{a3fe1ab8aa56407af37ef9c35b2471c9}
+      \strng{bibnamehash}{45f898413e6293ce69b877caa15d1b9b}
+      \strng{authorbibnamehash}{45f898413e6293ce69b877caa15d1b9b}
+      \strng{authornamehash}{45f898413e6293ce69b877caa15d1b9b}
+      \strng{authorfullhash}{a3fe1ab8aa56407af37ef9c35b2471c9}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0028-0836, 1476-4687}
+      \field{journaltitle}{Nature}
+      \field{langid}{english}
+      \field{month}{2}
+      \field{number}{5494}
+      \field{shortjournal}{Nature}
+      \field{title}{Computer Simulation of Protein Folding}
+      \field{urlday}{9}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{volume}{253}
+      \field{year}{1975}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{694\bibrangedash 698}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1038/253694a0
+      \endverb
+      \verb{file}
+      \verb /home/erichess/Zotero/storage/39Y4BS85/Levitt and Warshel - 1975 - Computer simulation of protein folding.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.nature.com/articles/253694a0
+      \endverb
+      \verb{url}
+      \verb https://www.nature.com/articles/253694a0
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
